@@ -1,0 +1,7 @@
+CONFUSION MATRIX:
+[[499   1]
+ [ 62  58]]
+
+Baseline Loss: 2125.42
+Protected Loss: 1464.5
+Damage Reduction %: 31.1
